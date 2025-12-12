@@ -49,14 +49,6 @@ This project simulates a real-world scenario where a business needs to analyze i
 
 ---
 
-## 📷 Preview
-
-> *(Add this after uploading an image in your GitHub repo)*
-
-![Excel Dashboard Preview](images/dashboard-preview.png)
-
----
-
 ## 📁 How to Use
 
 1. Clone or download this repository.
@@ -73,4 +65,3 @@ For any questions or collaboration, feel free to reach out:
 **Asad Ullah**  
 Electrical Engineering, Jamia Millia Islamia  
 📧 asadullahlmj@gmail.com  
-🌐 [Portfolio Website](http://127.0.0.1:5500/index.html)
